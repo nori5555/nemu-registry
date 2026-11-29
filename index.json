@@ -320,9 +320,9 @@
       "id": "en.flamecomics",
       "name": "Flame Comics",
       "altNames": [],
-      "version": 5,
-      "iconURL": "icons/en.flamecomics-v5.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.flamecomics-v5.aix",
+      "version": 6,
+      "iconURL": "icons/en.flamecomics-v6.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.flamecomics-v6.aix",
       "languages": [
         "en"
       ],
@@ -2198,9 +2198,9 @@
       "id": "multi.kagane",
       "name": "Kagane",
       "altNames": [],
-      "version": 5,
-      "iconURL": "icons/multi.kagane-v5.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.kagane-v5.aix",
+      "version": 6,
+      "iconURL": "icons/multi.kagane-v6.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.kagane-v6.aix",
       "languages": [
         "en",
         "es",
@@ -2219,7 +2219,7 @@
         "he"
       ],
       "contentRating": 1,
-      "baseURL": "https://kagane.cx",
+      "baseURL": "https://kagane.moe",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },

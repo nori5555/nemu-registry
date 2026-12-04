@@ -95,9 +95,9 @@
       "id": "zh.manhuagui",
       "name": "Manhuagui",
       "altNames": [],
-      "version": 10,
-      "iconURL": "icons/zh.manhuagui-v10.png",
-      "downloadURL": "sources/zh.manhuagui-v10.aix",
+      "version": 11,
+      "iconURL": "icons/zh.manhuagui-v11.png",
+      "downloadURL": "sources/zh.manhuagui-v11.aix",
       "languages": [
         "zh"
       ],
@@ -200,9 +200,9 @@
       "id": "zh.rumanhua",
       "name": "入漫画",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/zh.rumanhua-v1.png",
-      "downloadURL": "sources/zh.rumanhua-v1.aix",
+      "version": 2,
+      "iconURL": "icons/zh.rumanhua-v2.png",
+      "downloadURL": "sources/zh.rumanhua-v2.aix",
       "languages": [
         "zh"
       ],

@@ -302,21 +302,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "en.firescans",
-      "name": "Fire Scans",
-      "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.firescans-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.firescans-v2.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 0,
-      "baseURL": "https://firescans.xyz",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
       "id": "en.flamecomics",
       "name": "Flame Comics",
       "altNames": [],
@@ -358,21 +343,6 @@
       ],
       "contentRating": 0,
       "baseURL": "https://genztoons.org",
-      "minAppVersion": "0.8.3",
-      "maxAppVersion": null
-    },
-    {
-      "id": "en.grimscans",
-      "name": "Grim Scans",
-      "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.grimscans-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.grimscans-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 0,
-      "baseURL": "https://grimscans.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -617,21 +587,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "en.mangasect",
-      "name": "Manga Sect",
-      "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.mangasect-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangasect-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://mangasect.net",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
       "id": "en.mangabat",
       "name": "MangaBat",
       "altNames": [],
@@ -828,32 +783,17 @@
     },
     {
       "id": "en.mangatx",
-      "name": "MangaTx",
+      "name": "MangaTX",
       "altNames": [],
-      "version": 11,
-      "iconURL": "icons/en.mangatx-v11.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangatx-v11.aix",
+      "version": 9,
+      "iconURL": "icons/en.mangatx-v9.png",
+      "downloadURL": "https://raw.githubusercontent.com/Aidoku-Community/legacy-sources/gh-pages/sources/en.mangatx-v9.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
-      "baseURL": "https://mangatx.cc",
-      "minAppVersion": "0.8.3",
-      "maxAppVersion": null
-    },
-    {
-      "id": "en.manhuagold",
-      "name": "Manhuagold",
-      "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.manhuagold-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.manhuagold-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://manhuagold.top",
-      "minAppVersion": "0.7.1",
+      "baseURL": null,
+      "minAppVersion": null,
       "maxAppVersion": null
     },
     {
@@ -1744,21 +1684,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "id.komiksin",
-      "name": "Komiksin",
-      "altNames": [],
-      "version": 7,
-      "iconURL": "icons/id.komiksin-v7.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/id.komiksin-v7.aix",
-      "languages": [
-        "id"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://komiksin.net",
-      "minAppVersion": "0.8.3",
-      "maxAppVersion": null
-    },
-    {
       "id": "id.komiktap",
       "name": "Komiktap",
       "altNames": [],
@@ -2197,6 +2122,23 @@
       "contentRating": 1,
       "baseURL": "https://comic.naver.com",
       "minAppVersion": "0.7.2",
+      "maxAppVersion": null
+    },
+    {
+      "id": "ko.blacktoon",
+      "name": "블랙툰",
+      "altNames": [
+        "Blacktoon"
+      ],
+      "version": 1,
+      "iconURL": "icons/ko.blacktoon-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ko.blacktoon-v1.aix",
+      "languages": [
+        "ko"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://blacktoon428.com",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -3106,21 +3048,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "th.prettyfrank",
-      "name": "Pretty-Frank",
-      "altNames": [],
-      "version": 2,
-      "iconURL": "icons/th.prettyfrank-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/th.prettyfrank-v2.aix",
-      "languages": [
-        "th"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://www.pretty-frank.com",
-      "minAppVersion": "0.8.3",
-      "maxAppVersion": null
-    },
-    {
       "id": "th.upmanga",
       "name": "Up-Manga",
       "altNames": [],
@@ -3166,21 +3093,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "vi.cmanga",
-      "name": "CManga",
-      "altNames": [],
-      "version": 8,
-      "iconURL": "icons/vi.cmanga-v8.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/vi.cmanga-v8.aix",
-      "languages": [
-        "vi"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://cmangax17.com",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
       "id": "vi.cuutruyen",
       "name": "Cứu Truyện",
       "altNames": [],
@@ -3207,21 +3119,6 @@
       ],
       "contentRating": 1,
       "baseURL": "https://dilib.vn",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
-      "id": "vi.foxtruyen",
-      "name": "FoxTruyen",
-      "altNames": [],
-      "version": 6,
-      "iconURL": "icons/vi.foxtruyen-v6.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/vi.foxtruyen-v6.aix",
-      "languages": [
-        "vi"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://foxtruyen2.com",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -3267,21 +3164,6 @@
       ],
       "contentRating": 1,
       "baseURL": "https://truyenqq.online",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
-      "id": "vi.truyen3q",
-      "name": "TruyenTranh3Q",
-      "altNames": [],
-      "version": 4,
-      "iconURL": "icons/vi.truyen3q-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/vi.truyen3q-v4.aix",
-      "languages": [
-        "vi"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://manhua3q.com",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -3394,9 +3276,9 @@
       "id": "zh.manhuagui",
       "name": "Manhuagui",
       "altNames": [],
-      "version": 10,
-      "iconURL": "icons/zh.manhuagui-v10.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.manhuagui-v10.aix",
+      "version": 11,
+      "iconURL": "icons/zh.manhuagui-v11.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.manhuagui-v11.aix",
       "languages": [
         "zh"
       ],
@@ -3499,9 +3381,9 @@
       "id": "zh.rumanhua",
       "name": "入漫画",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/zh.rumanhua-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.rumanhua-v1.aix",
+      "version": 2,
+      "iconURL": "icons/zh.rumanhua-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.rumanhua-v2.aix",
       "languages": [
         "zh"
       ],

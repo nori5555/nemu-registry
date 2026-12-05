@@ -2327,9 +2327,9 @@
       "id": "multi.mangaball",
       "name": "MangaBall",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/multi.mangaball-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangaball-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.mangaball-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangaball-v2.aix",
       "languages": [
         "en",
         "ar",
@@ -2367,7 +2367,7 @@
         "zh"
       ],
       "contentRating": 1,
-      "baseURL": "https://mangaball.com",
+      "baseURL": "https://mangaball.net",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },

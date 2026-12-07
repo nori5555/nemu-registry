@@ -1459,6 +1459,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "es.rncalation",
+      "name": "Rncalation",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/es.rncalation-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.rncalation-v1.aix",
+      "languages": [
+        "es"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://rncalation.online",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "fr.astralmanga",
       "name": "Astral Manga",
       "altNames": [],
@@ -1807,14 +1822,14 @@
       "id": "it.mangaworld",
       "name": "MangaWorld",
       "altNames": [],
-      "version": 6,
-      "iconURL": "icons/it.mangaworld-v6.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/it.mangaworld-v6.aix",
+      "version": 7,
+      "iconURL": "icons/it.mangaworld-v7.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/it.mangaworld-v7.aix",
       "languages": [
         "it"
       ],
       "contentRating": 1,
-      "baseURL": "https://www.mangaworld.mx",
+      "baseURL": "https://www.mangaworld.me",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -1822,14 +1837,14 @@
       "id": "it.mangaworldadult",
       "name": "MangaWorldAdult",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/it.mangaworldadult-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/it.mangaworldadult-v4.aix",
+      "version": 5,
+      "iconURL": "icons/it.mangaworldadult-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/it.mangaworldadult-v5.aix",
       "languages": [
         "it"
       ],
       "contentRating": 2,
-      "baseURL": "https://www.mangaworldadult.net",
+      "baseURL": "https://www.mangaworldadult.org",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },

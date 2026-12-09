@@ -5,15 +5,15 @@
       "id": "ar.aasq",
       "name": "3asq",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/ar.aasq-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ar.aasq-v2.aix",
+      "version": 3,
+      "iconURL": "icons/ar.aasq-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ar.aasq-v3.aix",
       "languages": [
         "ar"
       ],
       "contentRating": 0,
       "baseURL": "https://3asq.online",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -28,7 +28,7 @@
       ],
       "contentRating": 1,
       "baseURL": "https://aquareader.org",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -58,6 +58,21 @@
       ],
       "contentRating": 2,
       "baseURL": "https://www.silentquill.net",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.artlapsa",
+      "name": "Art Lapsa",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.artlapsa-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.artlapsa-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://artlapsa.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -125,9 +140,9 @@
       "id": "en.atsumaru",
       "name": "Atsumaru",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.atsumaru-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.atsumaru-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v2.aix",
       "languages": [
         "en"
       ],
@@ -152,6 +167,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.bunmanga",
+      "name": "BunManga",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.bunmanga-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.bunmanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://bunmanga.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.chikari",
       "name": "Chikari",
       "altNames": [],
@@ -163,6 +193,21 @@
       ],
       "contentRating": 1,
       "baseURL": "https://chikari.moe",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.cocomic",
+      "name": "Cocomic",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.cocomic-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.cocomic-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://cocomic.co",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -335,14 +380,29 @@
       "id": "en.genztoons",
       "name": "Genz Toon",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.genztoons-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.genztoons-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.genztoons-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.genztoons-v2.aix",
       "languages": [
         "en"
       ],
       "contentRating": 0,
-      "baseURL": "https://genztoons.org",
+      "baseURL": "https://genztoons.net",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.gourmetscans",
+      "name": "Gourmet Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.gourmetscans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.gourmetscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://gourmetsupremacy.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -440,9 +500,9 @@
       "id": "en.kenscans",
       "name": "Ken Scans",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.kenscans-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.kenscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.kenscans-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.kenscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -478,6 +538,36 @@
       ],
       "contentRating": 1,
       "baseURL": "https://kingofshojo.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.kitsunedawn",
+      "name": "Kitsune Dawn",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.kitsunedawn-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.kitsunedawn-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://kitsunedawn.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.ksgroupscans",
+      "name": "KS Group Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.ksgroupscans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.ksgroupscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://ksgroupscans.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -647,6 +737,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.mangafree",
+      "name": "MangaFree",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.mangafree-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangafree-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangafree.info",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.mangago",
       "name": "Mangago",
       "altNames": [],
@@ -695,15 +800,30 @@
       "id": "en.mangakatana",
       "name": "MangaKatana",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.mangakatana-v3.png",
-      "downloadURL": "https://raw.githubusercontent.com/Aidoku-Community/legacy-sources/gh-pages/sources/en.mangakatana-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.mangakatana-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangakatana-v4.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
-      "baseURL": null,
-      "minAppVersion": null,
+      "baseURL": "https://mangakatana.com",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.mangamaniacs",
+      "name": "MangaManiacs",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.mangamaniacs-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangamaniacs-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangamaniacs.org",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -737,6 +857,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.mangaowlio",
+      "name": "MangaOwl.io",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.mangaowlio-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangaowlio-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangaowl.io",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.mangapill",
       "name": "MangaPill",
       "altNames": [],
@@ -755,15 +890,30 @@
       "id": "en.mangareadorg",
       "name": "MangaRead.org",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.mangareadorg-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangareadorg-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.mangareadorg-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangareadorg-v3.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://www.mangaread.org",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.mangasushi",
+      "name": "Mangasushi",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.mangasushi-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangasushi-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://mangasushi.org",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -794,6 +944,21 @@
       "contentRating": 2,
       "baseURL": null,
       "minAppVersion": null,
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.manhuanext",
+      "name": "ManhuaNext",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.manhuanext-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.manhuanext-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://manhuanext.com",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -979,6 +1144,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.renascans",
+      "name": "Renascans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.renascans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.renascans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://renascans.net",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.rinkocomics",
       "name": "Rinko Comics",
       "altNames": [],
@@ -991,6 +1171,21 @@
       "contentRating": 0,
       "baseURL": "https://rinkocomics.com",
       "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.ritharscans",
+      "name": "Ritharscans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.ritharscans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.ritharscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://ritharscans.com",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1035,6 +1230,21 @@
       ],
       "contentRating": 1,
       "baseURL": "https://roliascan.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.s2read",
+      "name": "S2Read",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.s2read-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.s2read-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://s2read.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -1147,14 +1357,14 @@
       "id": "en.timelesstoons",
       "name": "Timeless Toons",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.timelesstoons-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.timelesstoons-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.timelesstoons-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.timelesstoons-v2.aix",
       "languages": [
         "en"
       ],
       "contentRating": 0,
-      "baseURL": "https://timelesstoons.org",
+      "baseURL": "https://timelesstoons.net",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -1162,15 +1372,15 @@
       "id": "en.toonily",
       "name": "Toonily",
       "altNames": [],
-      "version": 10,
-      "iconURL": "icons/en.toonily-v10.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.toonily-v10.aix",
+      "version": 11,
+      "iconURL": "icons/en.toonily-v11.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.toonily-v11.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
       "baseURL": "https://toonily.com",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1231,6 +1441,21 @@
       "contentRating": 1,
       "baseURL": "https://toonz.to",
       "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.tritiniascans",
+      "name": "Tritinia Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.tritiniascans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.tritiniascans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://tritinia.org",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1327,15 +1552,15 @@
       "id": "en.webtoonxyz",
       "name": "WebtoonXYZ",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.webtoonxyz-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.webtoonxyz-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.webtoonxyz-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.webtoonxyz-v3.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
       "baseURL": "https://www.webtoon.xyz",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1354,6 +1579,51 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.writerscans",
+      "name": "Writers' Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.writerscans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.writerscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://writerscans.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.zazamanga",
+      "name": "ZazaManga",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.zazamanga-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.zazamanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.zazamanga.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.zinmanga",
+      "name": "Zin Manga",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.zinmanga-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.zinmanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.zinmanga.net",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "es.catharsisworld",
       "name": "Catharsis World",
       "altNames": [],
@@ -1365,7 +1635,7 @@
       ],
       "contentRating": 1,
       "baseURL": "https://catharsisworld.dig-it.info",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -2145,14 +2415,14 @@
       "altNames": [
         "Blacktoon"
       ],
-      "version": 1,
-      "iconURL": "icons/ko.blacktoon-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ko.blacktoon-v1.aix",
+      "version": 2,
+      "iconURL": "icons/ko.blacktoon-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ko.blacktoon-v2.aix",
       "languages": [
         "ko"
       ],
       "contentRating": 2,
-      "baseURL": "https://blacktoon428.com",
+      "baseURL": "https://www.blacktooninfo.com/blacktoon-link",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -2205,15 +2475,15 @@
       "id": "multi.grabberzone",
       "name": "GrabberZone",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/multi.grabberzone-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.grabberzone-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.grabberzone-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.grabberzone-v2.aix",
       "languages": [
         "multi"
       ],
       "contentRating": 0,
       "baseURL": "https://grabber.zone",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -2871,30 +3141,30 @@
       "id": "pt.flowermanga",
       "name": "Flower Manga",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/pt.flowermanga-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/pt.flowermanga-v3.aix",
+      "version": 4,
+      "iconURL": "icons/pt.flowermanga-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/pt.flowermanga-v4.aix",
       "languages": [
         "pt-BR"
       ],
       "contentRating": 1,
-      "baseURL": "https://flowermanga.net",
-      "minAppVersion": "0.7.1",
+      "baseURL": "https://flowermangas.net",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
       "id": "pt.mangalivre",
       "name": "Manga Livre",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/pt.mangalivre-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/pt.mangalivre-v2.aix",
+      "version": 3,
+      "iconURL": "icons/pt.mangalivre-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/pt.mangalivre-v3.aix",
       "languages": [
         "pt-BR"
       ],
       "contentRating": 1,
       "baseURL": "https://mangalivre.to",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -3096,15 +3366,15 @@
       "id": "tr.tortugaceviri",
       "name": "Tortuga Çeviri",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/tr.tortugaceviri-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/tr.tortugaceviri-v1.aix",
+      "version": 2,
+      "iconURL": "icons/tr.tortugaceviri-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/tr.tortugaceviri-v2.aix",
       "languages": [
         "tr"
       ],
       "contentRating": 1,
       "baseURL": "https://tortugaceviri.com",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {

@@ -185,9 +185,9 @@
       "id": "en.chikari",
       "name": "Chikari",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/en.chikari-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.chikari-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v5.aix",
       "languages": [
         "en"
       ],
@@ -875,15 +875,15 @@
       "id": "en.mangapill",
       "name": "MangaPill",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.mangapill-v2.png",
-      "downloadURL": "https://raw.githubusercontent.com/Aidoku-Community/legacy-sources/gh-pages/sources/en.mangapill-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.mangapill-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangapill-v3.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
-      "baseURL": null,
-      "minAppVersion": null,
+      "baseURL": "https://mangapill.com",
+      "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
     {
@@ -1732,9 +1732,9 @@
       "id": "es.rncalation",
       "name": "Rncalation",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/es.rncalation-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.rncalation-v1.aix",
+      "version": 2,
+      "iconURL": "icons/es.rncalation-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.rncalation-v2.aix",
       "languages": [
         "es"
       ],

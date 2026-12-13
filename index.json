@@ -1387,9 +1387,9 @@
       "id": "en.toonkotsu",
       "name": "Toonkotsu",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.toonkotsu-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.toonkotsu-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v3.aix",
       "languages": [
         "en"
       ],
@@ -3972,9 +3972,9 @@
       "id": "zh.jmcomic",
       "name": "禁漫天堂",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/zh.jmcomic-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.jmcomic-v3.aix",
+      "version": 4,
+      "iconURL": "icons/zh.jmcomic-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.jmcomic-v4.aix",
       "languages": [
         "zh"
       ],

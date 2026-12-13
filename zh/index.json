@@ -506,9 +506,9 @@
       "id": "zh.jmcomic",
       "name": "禁漫天堂",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/zh.jmcomic-v3.png",
-      "downloadURL": "sources/zh.jmcomic-v3.aix",
+      "version": 4,
+      "iconURL": "icons/zh.jmcomic-v4.png",
+      "downloadURL": "sources/zh.jmcomic-v4.aix",
       "languages": [
         "zh"
       ],

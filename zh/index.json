@@ -197,21 +197,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "zh.rumanhua",
-      "name": "入漫画",
-      "altNames": [],
-      "version": 2,
-      "iconURL": "icons/zh.rumanhua-v2.png",
-      "downloadURL": "sources/zh.rumanhua-v2.aix",
-      "languages": [
-        "zh"
-      ],
-      "contentRating": 0,
-      "baseURL": "https://m.rumanhua.org",
-      "minAppVersion": "0.7.1",
-      "maxAppVersion": null
-    },
-    {
       "id": "zh.zaimanhua",
       "name": "再漫画",
       "altNames": [],
@@ -375,6 +360,21 @@
       ],
       "contentRating": 1,
       "baseURL": "https://www.bilimanga.net",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "zh.rumanhua",
+      "name": "如漫画",
+      "altNames": [],
+      "version": 3,
+      "iconURL": "icons/zh.rumanhua-v3.png",
+      "downloadURL": "sources/zh.rumanhua-v3.aix",
+      "languages": [
+        "zh"
+      ],
+      "contentRating": 0,
+      "baseURL": "http://www.rumanhua2.com",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },

@@ -95,9 +95,9 @@
       "id": "zh.manhuagui",
       "name": "Manhuagui",
       "altNames": [],
-      "version": 11,
-      "iconURL": "icons/zh.manhuagui-v11.png",
-      "downloadURL": "sources/zh.manhuagui-v11.aix",
+      "version": 12,
+      "iconURL": "icons/zh.manhuagui-v12.png",
+      "downloadURL": "sources/zh.manhuagui-v12.aix",
       "languages": [
         "zh"
       ],

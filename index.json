@@ -1717,9 +1717,9 @@
       "id": "es.olympusscanlation",
       "name": "Olympus Scanlation",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/es.olympusscanlation-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.olympusscanlation-v1.aix",
+      "version": 2,
+      "iconURL": "icons/es.olympusscanlation-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.olympusscanlation-v2.aix",
       "languages": [
         "es"
       ],
@@ -3561,9 +3561,9 @@
       "id": "zh.manhuagui",
       "name": "Manhuagui",
       "altNames": [],
-      "version": 11,
-      "iconURL": "icons/zh.manhuagui-v11.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.manhuagui-v11.aix",
+      "version": 12,
+      "iconURL": "icons/zh.manhuagui-v12.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.manhuagui-v12.aix",
       "languages": [
         "zh"
       ],

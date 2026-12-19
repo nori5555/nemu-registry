@@ -242,12 +242,27 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.desirescans",
+      "name": "DesireScans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.desirescans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.desirescans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://desirescans.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.divascans",
       "name": "DivaScans",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.divascans-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.divascans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.divascans-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.divascans-v2.aix",
       "languages": [
         "en"
       ],
@@ -260,9 +275,9 @@
       "id": "en.drakescans",
       "name": "Drake Scans",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.drakescans-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.drakescans-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.drakescans-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.drakescans-v4.aix",
       "languages": [
         "en"
       ],
@@ -290,9 +305,9 @@
       "id": "en.elftoon",
       "name": "Elf Toon",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/en.elftoon-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.elftoon-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.elftoon-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.elftoon-v5.aix",
       "languages": [
         "en"
       ],
@@ -485,9 +500,9 @@
       "id": "en.kaynscans",
       "name": "Kayn Scans",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.kaynscans-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.kaynscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.kaynscans-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.kaynscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -644,6 +659,21 @@
       "contentRating": 1,
       "baseURL": "https://madarascans.net",
       "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.madaradex",
+      "name": "MadaraDex",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.madaradex-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.madaradex-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://madaradex.org",
+      "minAppVersion": "0.8.4",
       "maxAppVersion": null
     },
     {
@@ -1049,6 +1079,21 @@
       "contentRating": 1,
       "baseURL": "https://mkissa.to",
       "minAppVersion": "0.8.4",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.noveldex",
+      "name": "NovelDex",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.noveldex-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.noveldex-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://noveldex.io",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1462,9 +1507,9 @@
       "id": "en.valirscans",
       "name": "ValirScans",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.valirscans-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.valirscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.valirscans-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.valirscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -1711,6 +1756,21 @@
       "contentRating": 2,
       "baseURL": "https://manhwaweb.com",
       "minAppVersion": null,
+      "maxAppVersion": null
+    },
+    {
+      "id": "es.marmota",
+      "name": "Marmota Comics",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/es.marmota-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.marmota-v1.aix",
+      "languages": [
+        "es"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://marmota.me",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -2785,9 +2845,9 @@
       "id": "multi.mangafire",
       "name": "MangaFire",
       "altNames": [],
-      "version": 8,
-      "iconURL": "icons/multi.mangafire-v8.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v8.aix",
+      "version": 9,
+      "iconURL": "icons/multi.mangafire-v9.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v9.aix",
       "languages": [
         "en",
         "es",
@@ -3606,9 +3666,9 @@
       "id": "zh.noyacg",
       "name": "NoyAcg",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/zh.noyacg-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.noyacg-v3.aix",
+      "version": 4,
+      "iconURL": "icons/zh.noyacg-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.noyacg-v4.aix",
       "languages": [
         "zh"
       ],

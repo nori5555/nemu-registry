@@ -1804,6 +1804,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "es.submanhwa",
+      "name": "SubManhwa",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/es.submanhwa-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.submanhwa-v1.aix",
+      "languages": [
+        "es"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://submanhwa.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "fr.astralmanga",
       "name": "Astral Manga",
       "altNames": [],
@@ -2845,9 +2860,9 @@
       "id": "multi.mangafire",
       "name": "MangaFire",
       "altNames": [],
-      "version": 9,
-      "iconURL": "icons/multi.mangafire-v9.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v9.aix",
+      "version": 11,
+      "iconURL": "icons/multi.mangafire-v11.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v11.aix",
       "languages": [
         "en",
         "es",

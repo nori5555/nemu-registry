@@ -426,6 +426,24 @@
       "maxAppVersion": null
     },
     {
+      "id": "zh.freexcomic",
+      "name": "漫小肆韓漫",
+      "altNames": [
+        "FreeXcomic",
+        "漫小肆韩漫"
+      ],
+      "version": 1,
+      "iconURL": "icons/zh.freexcomic-v1.png",
+      "downloadURL": "sources/zh.freexcomic-v1.aix",
+      "languages": [
+        "zh"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.jjmhw13.one",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
       "id": "zh.msxhm",
       "name": "漫小肆韩漫",
       "altNames": [],

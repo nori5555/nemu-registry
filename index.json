@@ -155,9 +155,9 @@
       "id": "en.batcave",
       "name": "BatCave",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.batcave-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.batcave-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v4.aix",
       "languages": [
         "en"
       ],
@@ -1097,6 +1097,36 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.novelfull",
+      "name": "NovelFull",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.novelfull-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.novelfull-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://novelfull.net",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.novelping",
+      "name": "NovelPing",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.novelping-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.novelping-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://novelping.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.nyxscans",
       "name": "Nyx Scans",
       "altNames": [],
@@ -1552,9 +1582,9 @@
       "id": "en.vymanga",
       "name": "VyManga",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.vymanga-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.vymanga-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.vymanga-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.vymanga-v2.aix",
       "languages": [
         "en"
       ],
@@ -2860,9 +2890,9 @@
       "id": "multi.mangafire",
       "name": "MangaFire",
       "altNames": [],
-      "version": 11,
-      "iconURL": "icons/multi.mangafire-v11.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v11.aix",
+      "version": 12,
+      "iconURL": "icons/multi.mangafire-v12.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v12.aix",
       "languages": [
         "en",
         "es",
@@ -3964,6 +3994,24 @@
       "contentRating": 0,
       "baseURL": null,
       "minAppVersion": null,
+      "maxAppVersion": null
+    },
+    {
+      "id": "zh.freexcomic",
+      "name": "漫小肆韓漫",
+      "altNames": [
+        "FreeXcomic",
+        "漫小肆韩漫"
+      ],
+      "version": 1,
+      "iconURL": "icons/zh.freexcomic-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/zh.freexcomic-v1.aix",
+      "languages": [
+        "zh"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.jjmhw13.one",
+      "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
     {

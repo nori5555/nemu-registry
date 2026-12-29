@@ -47,6 +47,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.arenascans",
+      "name": "Arena Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.arenascans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.arenascans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://arenascan.com",
+      "minAppVersion": "0.8.3",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.armageddon",
       "name": "Armageddon",
       "altNames": [],
@@ -155,14 +170,29 @@
       "id": "en.atsumaru",
       "name": "Atsumaru",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.atsumaru-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.atsumaru-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v4.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://atsu.moe",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.baetoon",
+      "name": "BaeToon",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.baetoon-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.baetoon-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://baetoon.com",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -200,9 +230,9 @@
       "id": "en.chikari",
       "name": "Chikari",
       "altNames": [],
-      "version": 5,
-      "iconURL": "icons/en.chikari-v5.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v5.aix",
+      "version": 6,
+      "iconURL": "icons/en.chikari-v6.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v6.aix",
       "languages": [
         "en"
       ],
@@ -590,14 +620,14 @@
       "id": "en.lagoonscans",
       "name": "Lagoon Scans",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.lagoonscans-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.lagoonscans-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.lagoonscans-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.lagoonscans-v4.aix",
       "languages": [
         "en"
       ],
       "contentRating": 0,
-      "baseURL": "https://lagoonscans.net",
+      "baseURL": "https://lagoonscans.com",
       "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
@@ -613,6 +643,21 @@
       ],
       "contentRating": 2,
       "baseURL": "https://lewdmanhwa.com",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.lgbtoon",
+      "name": "LGBToon",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.lgbtoon-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.lgbtoon-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://lgbtoon.com",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -1130,9 +1175,9 @@
       "id": "en.nyxscans",
       "name": "Nyx Scans",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/en.nyxscans-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.nyxscans-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.nyxscans-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.nyxscans-v3.aix",
       "languages": [
         "en"
       ],
@@ -1154,6 +1199,21 @@
       "contentRating": 2,
       "baseURL": null,
       "minAppVersion": null,
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.orionscans",
+      "name": "Orion Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.orionscans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.orionscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://orion-scans.com",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1567,9 +1627,9 @@
       "id": "en.vortexscans",
       "name": "Vortex Scans",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/en.vortexscans-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.vortexscans-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.vortexscans-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.vortexscans-v5.aix",
       "languages": [
         "en"
       ],
@@ -1597,15 +1657,15 @@
       "id": "en.webnex",
       "name": "Webnex",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.webnex-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.webnex-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.webnex-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.webnex-v2.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://webnex.cc",
-      "minAppVersion": "0.8.3",
+      "minAppVersion": "0.8.4",
       "maxAppVersion": null
     },
     {
@@ -2287,9 +2347,9 @@
       "id": "ja.mangarawjp",
       "name": "MangaRawJP",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/ja.mangarawjp-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.mangarawjp-v2.aix",
+      "version": 3,
+      "iconURL": "icons/ja.mangarawjp-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.mangarawjp-v3.aix",
       "languages": [
         "ja"
       ],
@@ -2437,9 +2497,9 @@
       "id": "ja.comicaction",
       "name": "webアクション",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/ja.comicaction-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.comicaction-v1.aix",
+      "version": 2,
+      "iconURL": "icons/ja.comicaction-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.comicaction-v2.aix",
       "languages": [
         "ja"
       ],
@@ -2454,9 +2514,9 @@
       "altNames": [
         "Comic Days"
       ],
-      "version": 2,
-      "iconURL": "icons/ja.comicdays-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.comicdays-v2.aix",
+      "version": 3,
+      "iconURL": "icons/ja.comicdays-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.comicdays-v3.aix",
       "languages": [
         "ja"
       ],
@@ -2488,9 +2548,9 @@
       "altNames": [
         "Shonen Jump+"
       ],
-      "version": 2,
-      "iconURL": "icons/ja.shonenjumpplus-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.shonenjumpplus-v2.aix",
+      "version": 3,
+      "iconURL": "icons/ja.shonenjumpplus-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.shonenjumpplus-v3.aix",
       "languages": [
         "ja"
       ],

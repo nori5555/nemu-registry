@@ -170,9 +170,9 @@
       "id": "en.atsumaru",
       "name": "Atsumaru",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/en.atsumaru-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.atsumaru-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v5.aix",
       "languages": [
         "en"
       ],
@@ -200,15 +200,15 @@
       "id": "en.batcave",
       "name": "BatCave",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/en.batcave-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.batcave-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v5.aix",
       "languages": [
         "en"
       ],
       "contentRating": 0,
       "baseURL": "https://batcave.biz",
-      "minAppVersion": "0.7.1",
+      "minAppVersion": "0.9.1",
       "maxAppVersion": null
     },
     {
@@ -344,6 +344,23 @@
       "contentRating": 2,
       "baseURL": "https://dynasty-scans.com",
       "minAppVersion": "0.9.0",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.mangafree",
+      "name": "Eggplants",
+      "altNames": [
+        "MangaFree"
+      ],
+      "version": 2,
+      "iconURL": "icons/en.mangafree-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangafree-v2.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://eggplants.net",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -485,9 +502,9 @@
       "id": "en.hentai2read",
       "name": "Hentai2Read",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/en.hentai2read-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.hentai2read-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.hentai2read-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.hentai2read-v4.aix",
       "languages": [
         "en"
       ],
@@ -812,21 +829,6 @@
       "maxAppVersion": null
     },
     {
-      "id": "en.mangafree",
-      "name": "MangaFree",
-      "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.mangafree-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangafree-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 2,
-      "baseURL": "https://mangafree.info",
-      "minAppVersion": "0.8.3",
-      "maxAppVersion": null
-    },
-    {
       "id": "en.mangago",
       "name": "Mangago",
       "altNames": [],
@@ -838,6 +840,21 @@
       ],
       "contentRating": 2,
       "baseURL": "https://www.mangago.me",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
+      "id": "en.mangahub",
+      "name": "MangaHub",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.mangahub-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.mangahub-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://mangahub.io",
       "minAppVersion": "0.7.1",
       "maxAppVersion": null
     },
@@ -1217,6 +1234,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.paradisescans",
+      "name": "Paradise Scans",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.paradisescans-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.paradisescans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://paradisescans.com",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.qiscans",
       "name": "Qi Scans",
       "altNames": [
@@ -1429,6 +1461,21 @@
       "maxAppVersion": null
     },
     {
+      "id": "en.springtoons",
+      "name": "Spring Toons",
+      "altNames": [],
+      "version": 1,
+      "iconURL": "icons/en.springtoons-v1.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.springtoons-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://springtoons.org",
+      "minAppVersion": "0.7.1",
+      "maxAppVersion": null
+    },
+    {
       "id": "en.stonescape",
       "name": "StoneScape",
       "altNames": [],
@@ -1462,15 +1509,15 @@
       "id": "en.templescan",
       "name": "Temple Scan",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/en.templescan-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.templescan-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.templescan-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/en.templescan-v2.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
-      "baseURL": "https://templetoons.com",
-      "minAppVersion": "0.7.1",
+      "baseURL": "https://templecomic.com",
+      "minAppVersion": "0.8.3",
       "maxAppVersion": null
     },
     {
@@ -1837,9 +1884,9 @@
       "id": "es.manhwaweb",
       "name": "ManhwaWeb",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/es.manhwaweb-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.manhwaweb-v1.aix",
+      "version": 2,
+      "iconURL": "icons/es.manhwaweb-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/es.manhwaweb-v2.aix",
       "languages": [
         "es"
       ],
@@ -2317,9 +2364,9 @@
       "id": "ja.mangamura",
       "name": "Manga Mura",
       "altNames": [],
-      "version": 4,
-      "iconURL": "icons/ja.mangamura-v4.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.mangamura-v4.aix",
+      "version": 5,
+      "iconURL": "icons/ja.mangamura-v5.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.mangamura-v5.aix",
       "languages": [
         "ja"
       ],
@@ -2377,9 +2424,9 @@
       "id": "ja.rawotaku",
       "name": "Raw Otaku",
       "altNames": [],
-      "version": 2,
-      "iconURL": "icons/ja.rawotaku-v2.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.rawotaku-v2.aix",
+      "version": 3,
+      "iconURL": "icons/ja.rawotaku-v3.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.rawotaku-v3.aix",
       "languages": [
         "ja"
       ],
@@ -2422,9 +2469,9 @@
       "id": "ja.rawkuma",
       "name": "Rawkuma",
       "altNames": [],
-      "version": 6,
-      "iconURL": "icons/ja.rawkuma-v6.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.rawkuma-v6.aix",
+      "version": 7,
+      "iconURL": "icons/ja.rawkuma-v7.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.rawkuma-v7.aix",
       "languages": [
         "ja"
       ],
@@ -2467,9 +2514,9 @@
       "id": "ja.soraraw",
       "name": "Soraraw",
       "altNames": [],
-      "version": 10,
-      "iconURL": "icons/ja.soraraw-v10.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.soraraw-v10.aix",
+      "version": 11,
+      "iconURL": "icons/ja.soraraw-v11.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.soraraw-v11.aix",
       "languages": [
         "ja"
       ],
@@ -2482,9 +2529,9 @@
       "id": "ja.spoilerplus",
       "name": "SpoilerPlus",
       "altNames": [],
-      "version": 3,
-      "iconURL": "icons/ja.spoilerplus-v3.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.spoilerplus-v3.aix",
+      "version": 4,
+      "iconURL": "icons/ja.spoilerplus-v4.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.spoilerplus-v4.aix",
       "languages": [
         "ja"
       ],
@@ -2531,9 +2578,9 @@
       "altNames": [
         "NicoNicoManga"
       ],
-      "version": 1,
-      "iconURL": "icons/ja.niceovideoseiga-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.niceovideoseiga-v1.aix",
+      "version": 2,
+      "iconURL": "icons/ja.niceovideoseiga-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/ja.niceovideoseiga-v2.aix",
       "languages": [
         "ja"
       ],
@@ -3251,9 +3298,9 @@
       "id": "multi.yaoime",
       "name": "yaoi.me",
       "altNames": [],
-      "version": 1,
-      "iconURL": "icons/multi.yaoime-v1.png",
-      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.yaoime-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.yaoime-v2.png",
+      "downloadURL": "https://aidoku-community.github.io/sources/sources/multi.yaoime-v2.aix",
       "languages": [
         "en",
         "ja",
